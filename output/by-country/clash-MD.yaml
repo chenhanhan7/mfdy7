@@ -4,26 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇺 澳大利亚 (Australia) 01 - cr7
-  server: 82.117.225.12
+- name: 🇲🇩 摩尔多瓦 (Moldova) 01 - cr7
+  server: 188.225.44.208
   port: 443
   udp: true
   type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
   tls: true
-  servername: kuruish.org
+  servername: origin.dgmasterai.org
   skip-cert-verify: false
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: rpc.v2.ObjectService
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇺 澳大利亚 (Australia) 01 - cr7
+  - 🇲🇩 摩尔多瓦 (Moldova) 01 - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇺 澳大利亚 (Australia) 01 - cr7
+  - 🇲🇩 摩尔多瓦 (Moldova) 01 - cr7
 rules:
 - MATCH,PROXIES
