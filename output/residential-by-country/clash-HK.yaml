@@ -9,30 +9,20 @@ proxies:
   port: 443
   udp: true
   type: hysteria2
-  password: 96c798f6-4645-11ee-b8a1-f23c9164ca5d
-  sni: 269c67f1-tpneo0-u10a65-1os43.nw4.hyhuawei.com
+  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
+  sni: 903a2ce6-tpneo0-u3xqxa-1q91p.nw4.hyhuawei.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - cr7
-  server: 5641sdds.df6h451rh.xin
-  port: 443
-  udp: true
-  type: anytls
-  password: 0324fbc29561
-  sni: images.ctfassets.net
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - cr7
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - cr7
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - cr7
 rules:
 - MATCH,PROXIES

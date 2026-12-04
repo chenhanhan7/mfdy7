@@ -4,17 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - cr7",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - cr7",
-      "server": "200.169.179.233",
+      "server": "201.51.12.98",
       "server_port": 443,
       "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
       "tls": {
@@ -23,7 +27,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -34,60 +38,7 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - cr7",
-      "server": "147.45.175.81",
-      "server_port": 443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xssite.webredirect.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc-ru"
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - cr7",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
-      "tls": {
-        "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - cr7",
-      "server": "83.141.70.167",
-      "server_port": 443,
-      "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ch.primarymaster.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY",
-          "short_id": "8b8dd8a1c0c468d3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - cr7",
-      "server": "195.206.235.232",
+      "server": "79.182.70.232",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
@@ -105,12 +56,24 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - cr7",
-      "server": "90.156.203.62",
-      "server_port": 5112,
-      "method": "chacha20-ietf-poly1305",
-      "password": "VVlAff77CnAU43Aoc5j15Y"
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - cr7",
+      "server": "176.114.83.136",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "qmhqtjkrnwqriwdqek.fcloudservices.site",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
     },
     {
       "type": "selector",
@@ -120,10 +83,7 @@
         "🇷🇺 俄罗斯 (Russia) 01 - cr7",
         "🇷🇺 俄罗斯 (Russia) 02 - cr7",
         "🇷🇺 俄罗斯 (Russia) 03 - cr7",
-        "🇷🇺 俄罗斯 (Russia) 04 - cr7",
-        "🇷🇺 俄罗斯 (Russia) 05 - cr7",
-        "🇷🇺 俄罗斯 (Russia) 06 - cr7",
-        "🇷🇺 俄罗斯 (Russia) 07 - cr7"
+        "🇷🇺 俄罗斯 (Russia) 04 - cr7"
       ]
     },
     {
@@ -133,10 +93,7 @@
         "🇷🇺 俄罗斯 (Russia) 01 - cr7",
         "🇷🇺 俄罗斯 (Russia) 02 - cr7",
         "🇷🇺 俄罗斯 (Russia) 03 - cr7",
-        "🇷🇺 俄罗斯 (Russia) 04 - cr7",
-        "🇷🇺 俄罗斯 (Russia) 05 - cr7",
-        "🇷🇺 俄罗斯 (Russia) 06 - cr7",
-        "🇷🇺 俄罗斯 (Russia) 07 - cr7"
+        "🇷🇺 俄罗斯 (Russia) 04 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
