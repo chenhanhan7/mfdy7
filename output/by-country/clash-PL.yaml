@@ -6,24 +6,12 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - cr7
   server: 217.30.10.44
-  port: 9041
+  port: 9052
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 02 - cr7
-  server: 201.58.139.224
-  port: 443
-  udp: true
-  type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  tls: true
-  reality-opts:
-    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
-    short-id: 3fa7061ba75a8305
-  servername: 6bab49t.pl4.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 03 - cr7
   server: 45.194.66.177
   port: 443
   udp: true
@@ -33,6 +21,19 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 03 - cr7
+  server: 201.58.178.197
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
+    short-id: 0df067145606c0b0
+  servername: lesson4.schoolpizorbz.xyz
+  client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 04 - cr7
   server: 201.58.178.207
   port: 443
@@ -47,58 +48,6 @@ proxies:
   servername: lesson2.schoolpizorbz.xyz
   client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 05 - cr7
-  server: 177.202.76.30
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
-    short-id: d52f9a703c9bf2d9
-  servername: lesson14.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 06 - cr7
-  server: 153.56.229.123
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
-    short-id: 9735c9b8cc6b0277
-  servername: 0d0f87t.pl9.h1clayd.click
-  client-fingerprint: safari
-- name: 🇵🇱 波兰 (Poland) 07 - cr7
-  server: 201.58.178.197
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
-    short-id: 0df067145606c0b0
-  servername: lesson4.schoolpizorbz.xyz
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 08 - cr7
-  server: 201.58.178.236
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  servername: lesson1.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 09 - cr7
   server: 144.31.171.12
   port: 443
   udp: true
@@ -111,7 +60,20 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 10 - cr7
+- name: 🇵🇱 波兰 (Poland) 06 - cr7
+  server: lesson14.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: d52f9a703c9bf2d9
+  servername: lesson14.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 07 - cr7
   server: lesson3.schoolpizorbz.xyz
   port: 443
   udp: true
@@ -123,23 +85,34 @@ proxies:
     public-key: U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M
     short-id: fda0df7561508080
   servername: lesson3.schoolpizorbz.xyz
-  client-fingerprint: ios
-- name: 🇵🇱 波兰 (Poland) 11 - cr7
-  server: 0ae841g.ee3.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 08 - cr7
+  server: lesson15.schoolpizorbz.xyz
   port: 443
   udp: true
   type: vless
-  uuid: 89424034-d8de-4173-98b6-ef0a85b8c98f
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
-    short-id: 387cae96238a0ff2
-  servername: 0ae841g.ee3.h1clayd.click
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c202f45df63d
-- name: 🇵🇱 波兰 (Poland) 12 - cr7
+    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
+    short-id: 4e1a1a1c3d18869e
+  servername: lesson15.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 09 - cr7
+  server: lesson1.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
+  servername: lesson1.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 10 - cr7
   server: 150.251.113.34
   port: 443
   udp: true
@@ -167,8 +140,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 08 - cr7
   - 🇵🇱 波兰 (Poland) 09 - cr7
   - 🇵🇱 波兰 (Poland) 10 - cr7
-  - 🇵🇱 波兰 (Poland) 11 - cr7
-  - 🇵🇱 波兰 (Poland) 12 - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -184,7 +155,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 08 - cr7
   - 🇵🇱 波兰 (Poland) 09 - cr7
   - 🇵🇱 波兰 (Poland) 10 - cr7
-  - 🇵🇱 波兰 (Poland) 11 - cr7
-  - 🇵🇱 波兰 (Poland) 12 - cr7
 rules:
 - MATCH,PROXIES

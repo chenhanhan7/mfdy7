@@ -16,7 +16,7 @@ proxies:
     public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
     short-id: b6e0c5d0f2d5f45d
   servername: bobaibiba.site
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 02 - cr7
   server: 77.90.161.15
   port: 443
@@ -31,7 +31,31 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 - name: 🇫🇮 芬兰 (Finland) 03 - cr7
-  server: 48.102.201.124
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+- name: 🇫🇮 芬兰 (Finland) 04 - cr7
+  server: 31.76.8.195
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
+    short-id: ae3cdc4eca7374a8
+  servername: lesson12.schoolpizorbz.xyz
+  client-fingerprint: safari
+- name: 🇫🇮 芬兰 (Finland) 05 - cr7
+  server: lesson11.schoolpizorbz.xyz
   port: 443
   udp: true
   type: vless
@@ -43,34 +67,8 @@ proxies:
     short-id: a16c828fc2b70207
   servername: lesson11.schoolpizorbz.xyz
   client-fingerprint: safari
-- name: 🇫🇮 芬兰 (Finland) 04 - cr7
-  server: 48.102.138.212
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
-    short-id: 68bf8009e520f8da
-  servername: lesson13.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 05 - cr7
-  server: 31.76.21.252
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
-    short-id: 190004e1840538bf
-  servername: lesson5.schoolpizorbz.xyz
-  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 06 - cr7
-  server: 83.143.112.79
+  server: lesson10.schoolpizorbz.xyz
   port: 443
   udp: true
   type: vless
@@ -81,35 +79,20 @@ proxies:
     public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
     short-id: c9899c71959d69e4
   servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 07 - cr7
-  server: 201.58.176.19
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 08 - cr7
-  server: 13.141.37.218
-  port: 443
-  udp: true
-  type: vless
-  uuid: cfe9ba69-d3a8-4fc5-bca9-a9d5d3ce277f
-  tls: true
-  reality-opts:
-    public-key: rFlgELqjJIipJVkXwK3-o1dWm27lnRRpTTc-zTpu7jc
-    short-id: cf582b0f1496cbdd
-  servername: e89c7eg.fi7.h1clayd.click
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5c6699e0638c
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,7 +105,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 05 - cr7
   - 🇫🇮 芬兰 (Finland) 06 - cr7
   - 🇫🇮 芬兰 (Finland) 07 - cr7
-  - 🇫🇮 芬兰 (Finland) 08 - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -135,6 +117,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 05 - cr7
   - 🇫🇮 芬兰 (Finland) 06 - cr7
   - 🇫🇮 芬兰 (Finland) 07 - cr7
-  - 🇫🇮 芬兰 (Finland) 08 - cr7
 rules:
 - MATCH,PROXIES

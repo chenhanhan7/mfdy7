@@ -15,7 +15,7 @@
         "server_name": "bobaibiba.site",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -50,7 +50,42 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 03 - cr7",
-      "server": "48.102.201.124",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "45.144.234.157"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - cr7",
+      "server": "31.76.8.195",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson12.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg",
+          "short_id": "ae3cdc4eca7374a8"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - cr7",
+      "server": "lesson11.schoolpizorbz.xyz",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
       "flow": "xtls-rprx-vision",
@@ -70,50 +105,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 - cr7",
-      "server": "48.102.138.212",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson13.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU",
-          "short_id": "68bf8009e520f8da"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 05 - cr7",
-      "server": "31.76.21.252",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson5.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik",
-          "short_id": "190004e1840538bf"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 06 - cr7",
-      "server": "83.143.112.79",
+      "server": "lesson10.schoolpizorbz.xyz",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
       "flow": "xtls-rprx-vision",
@@ -122,7 +115,7 @@
         "server_name": "lesson10.schoolpizorbz.xyz",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -134,46 +127,22 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 07 - cr7",
-      "server": "201.58.176.19",
+      "server": "77.83.247.149",
       "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lesson9.schoolpizorbz.xyz",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8",
-          "short_id": "06df4d3e93672c24"
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 08 - cr7",
-      "server": "13.141.37.218",
-      "server_port": 443,
-      "uuid": "cfe9ba69-d3a8-4fc5-bca9-a9d5d3ce277f",
-      "tls": {
-        "enabled": true,
-        "server_name": "e89c7eg.fi7.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rFlgELqjJIipJVkXwK3-o1dWm27lnRRpTTc-zTpu7jc",
-          "short_id": "cf582b0f1496cbdd"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "5c6699e0638c"
       }
     },
     {
@@ -187,8 +156,7 @@
         "🇫🇮 芬兰 (Finland) 04 - cr7",
         "🇫🇮 芬兰 (Finland) 05 - cr7",
         "🇫🇮 芬兰 (Finland) 06 - cr7",
-        "🇫🇮 芬兰 (Finland) 07 - cr7",
-        "🇫🇮 芬兰 (Finland) 08 - cr7"
+        "🇫🇮 芬兰 (Finland) 07 - cr7"
       ]
     },
     {
@@ -201,8 +169,7 @@
         "🇫🇮 芬兰 (Finland) 04 - cr7",
         "🇫🇮 芬兰 (Finland) 05 - cr7",
         "🇫🇮 芬兰 (Finland) 06 - cr7",
-        "🇫🇮 芬兰 (Finland) 07 - cr7",
-        "🇫🇮 芬兰 (Finland) 08 - cr7"
+        "🇫🇮 芬兰 (Finland) 07 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
