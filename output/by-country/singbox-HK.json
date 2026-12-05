@@ -4,20 +4,76 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - cr7",
-      "server": "202.146.222.174",
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - cr7",
+      "server": "210.0.244.253",
       "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "uuid": "4f802645-ef89-4ad4-8bb9-92304a7dafe5",
       "tls": {
         "enabled": true,
-        "server_name": "t.me",
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4",
+          "short_id": "ccbf79e34616"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - cr7",
+      "server": "152.32.254.68",
+      "server_port": 5010,
+      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
+      "tls": {
+        "enabled": true,
+        "server_name": "nas.aizhzo.com",
+        "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - cr7",
+      "server": "218.102.165.5",
+      "server_port": 16706,
+      "password": "2229a0db-0fc1-4523-bc85-94c1c8dd3b83",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk05-z.ylxblkyndjj.sbs",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - cr7",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - cr7",
+      "server": "202.146.222.89",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "202.146.222.89",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - cr7",
       "server": "202.146.222.54",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -29,31 +85,84 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - cr7",
-      "server": "5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - cr7",
+      "server": "202.146.222.174",
       "server_port": 443,
-      "password": "2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d",
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com",
+        "server_name": "off",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - cr7",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - cr7",
       "server": "202.146.222.29",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/wangcai2≡ƒç",
+        "server_name": "https://t.me/wangcai2ð",
         "insecure": true
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 09 - cr7",
+      "server": "cb5bf3d8-tmeqo0-0-1jcwu.nw4.hyhuawei.com",
+      "server_port": 443,
+      "password": "f93486ce-cc84-11ed-9e98-f23c913c8d2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "cb5bf3d8-tmeqo0-0-1jcwu.nw4.hyhuawei.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - cr7",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 10 - cr7",
+      "server": "hp.cpminig.com",
+      "server_port": 443,
+      "uuid": "725704a8-9fac-4151-9457-54aa81791643",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.hkbea.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vvCSGfEaZ0eBFTb-QK3xGIZU1ia2oBJSbfwSP947EUo",
+          "short_id": "c616738756ac"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 11 - cr7",
+      "server": "103.238.227.211",
+      "server_port": 21002,
+      "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
+          "short_id": "f0e6a8bb98db3efd"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 12 - cr7",
       "server": "103.238.227.211",
       "server_port": 21004,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
@@ -62,7 +171,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -73,27 +182,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - cr7",
-      "server": "103.238.227.211",
-      "server_port": 21003,
-      "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
-          "short_id": "eb9539689690d35c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - cr7",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 13 - cr7",
       "server": "103.238.227.211",
       "server_port": 21001,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
@@ -113,9 +202,9 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - cr7",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 14 - cr7",
       "server": "103.238.227.211",
-      "server_port": 21002,
+      "server_port": 21003,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
       "tls": {
         "enabled": true,
@@ -127,54 +216,20 @@
         "reality": {
           "enabled": true,
           "public_key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
-          "short_id": "f0e6a8bb98db3efd"
+          "short_id": "eb9539689690d35c"
         }
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 09 - cr7",
-      "server": "152.32.254.68",
-      "server_port": 5010,
-      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 15 - cr7",
+      "server": "119.236.249.180",
+      "server_port": 443,
+      "password": "bd515574-3b10-11ee-ac14-f23c9164ca5d",
       "tls": {
         "enabled": true,
-        "server_name": "nas.aizhzo.com",
+        "server_name": "919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com",
         "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 10 - cr7",
-      "server": "b3z1a.xiaoyan.io",
-      "server_port": 16622,
-      "uuid": "40c97604-fae8-42cb-9c65-032432047f87",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 11 - cr7",
-      "server": "b3z1a.xiaoyan.io",
-      "server_port": 16632,
-      "uuid": "40c97604-fae8-42cb-9c65-032432047f87",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
-        }
       }
     },
     {
@@ -192,7 +247,11 @@
         "🇭🇰 中国香港 (Hong Kong) 08 - cr7",
         "🇭🇰 中国香港 (Hong Kong) 09 - cr7",
         "🇭🇰 中国香港 (Hong Kong) 10 - cr7",
-        "🇭🇰 中国香港 (Hong Kong) 11 - cr7"
+        "🇭🇰 中国香港 (Hong Kong) 11 - cr7",
+        "🇭🇰 中国香港 (Hong Kong) 12 - cr7",
+        "🇭🇰 中国香港 (Hong Kong) 13 - cr7",
+        "🇭🇰 中国香港 (Hong Kong) 14 - cr7",
+        "🇭🇰 中国香港 (Hong Kong) 15 - cr7"
       ]
     },
     {
@@ -209,7 +268,11 @@
         "🇭🇰 中国香港 (Hong Kong) 08 - cr7",
         "🇭🇰 中国香港 (Hong Kong) 09 - cr7",
         "🇭🇰 中国香港 (Hong Kong) 10 - cr7",
-        "🇭🇰 中国香港 (Hong Kong) 11 - cr7"
+        "🇭🇰 中国香港 (Hong Kong) 11 - cr7",
+        "🇭🇰 中国香港 (Hong Kong) 12 - cr7",
+        "🇭🇰 中国香港 (Hong Kong) 13 - cr7",
+        "🇭🇰 中国香港 (Hong Kong) 14 - cr7",
+        "🇭🇰 中国香港 (Hong Kong) 15 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

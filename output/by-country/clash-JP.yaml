@@ -5,78 +5,126 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - cr7
-  server: 8.216.9.154
-  port: 5555
+  server: 129.153.71.28
+  port: 28863
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: 3e956106-7f92-4cbf-bf77-715d3890fa84
+  tls: true
+  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
 - name: 🇯🇵 日本 (Japan) 02 - cr7
-  server: 47.74.18.249
+  server: 8.211.130.59
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 03 - cr7
-  server: 8.216.9.41
+  server: 8.216.8.185
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 04 - cr7
-  server: 8.211.129.80
+  server: 8.209.249.190
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 - cr7
-  server: 47.91.2.13
+  server: 8.216.8.176
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 06 - cr7
-  server: 103.106.228.33
-  port: 17938
+  server: 8.216.18.167
+  port: 5555
   udp: true
   type: ss
-  cipher: aes-128-gcm
-  password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 07 - cr7
-  server: 47.74.49.154
+  server: 8.216.9.15
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 08 - cr7
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: 8.211.175.236
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 09 - cr7
-  server: 84.247.155.196
-  port: 80
+  server: 47.74.17.125
+  port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 09 - cr7
+  server: 103.106.228.33
+  port: 17938
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
 - name: 🇯🇵 日本 (Japan) 10 - cr7
-  server: 209.33.171.73
+  server: 8.211.131.30
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 11 - cr7
+  server: 8.216.17.19
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 12 - cr7
+  server: 8.209.253.213
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 13 - cr7
+  server: 167.17.179.141
   port: 443
   udp: true
-  type: hysteria2
-  password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
-  sni: counterorder.newbuzideas.org
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 11 - cr7
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: wZMrP9NAAYp7RVDmqUjnEg
+- name: 🇯🇵 日本 (Japan) 14 - cr7
+  server: a.xstupid.com
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+- name: 🇯🇵 日本 (Japan) 15 - cr7
+  server: jpa.123069.xyz
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 16 - cr7
+  server: 8.216.9.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 17 - cr7
   server: 168.110.63.247
   port: 8081
   udp: true
@@ -87,7 +135,25 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇯🇵 日本 (Japan) 12 - cr7
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 18 - cr7
+  server: jpk.wentibuxiaobuda.xyz
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 19 - cr7
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 8.211.175.236
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 20 - cr7
   server: 158.101.151.157
   port: 443
   udp: true
@@ -99,8 +165,21 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 21 - cr7
+  server: se1.jp.fastline0927.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
+    short-id: c5967a84c78d02d3
+  servername: www.hhgaa.cc
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 13 - cr7
+- name: 🇯🇵 日本 (Japan) 22 - cr7
   server: 161.33.20.255
   port: 8880
   udp: true
@@ -111,7 +190,25 @@ proxies:
   network: ws
   ws-opts:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
-- name: 🇯🇵 日本 (Japan) 14 - cr7
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 23 - cr7
+  server: jpk.wentibuxiaobuda.xyz
+  port: 9443
+  udp: true
+  type: trojan
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 24 - cr7
+  server: 129.225.181.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 25 - cr7
   server: 45.76.100.165
   port: 443
   udp: true
@@ -128,65 +225,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 15 - cr7
-  server: 172.105.197.24
-  port: 443
-  udp: true
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 16 - cr7
-  server: 139.162.91.235
-  port: 443
-  udp: true
-  type: vless
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-  tls: true
-  reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: 04bc2d25
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 17 - cr7
-  server: 139.162.91.182
-  port: 443
-  udp: true
-  type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  tls: true
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 18 - cr7
-  server: jpa.123069.xyz
-  port: 53758
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇯🇵 日本 (Japan) 19 - cr7
+- name: 🇯🇵 日本 (Japan) 26 - cr7
   server: 139.162.91.137
   port: 443
   udp: true
@@ -203,82 +242,132 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 20 - cr7
-  server: jpk.wentibuxiaobuda.xyz
-  port: 9443
+- name: 🇯🇵 日本 (Japan) 27 - cr7
+  server: 45.63.127.213
+  port: 443
   udp: true
-  type: trojan
-  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
-  sni: jpk.wentibuxiaobuda.xyz
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 21 - cr7
-  server: gls7yp6-g01.jp03-j7-vm0.entry.fr0528.art
-  port: 21581
-  udp: true
-  type: vmess
-  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
-  alterId: 1
-  cipher: auto
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
   tls: true
-  servername: gls7yp6-g01.jp03-j7-vm0.entry.fr0528.art
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 28 - cr7
+  server: cn2.jp.fastline0927.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: h_JYIv3UPQtWnndOyzshsUNJ
+  sni: cn2.jp.fastline0927.com
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 29 - cr7
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 30 - cr7
+  server: 139.162.91.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  tls: true
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: 83fcd6d1
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 31 - cr7
+  server: 139.162.91.182
+  port: 443
+  udp: true
+  type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  tls: true
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 32 - cr7
+  server: 84.22.150.39
+  port: 7443
+  udp: true
+  type: vless
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 22 - cr7
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇯🇵 日本 (Japan) 33 - cr7
+  server: 45.77.241.190
+  port: 8441
+  udp: true
+  type: vless
+  uuid: 3011e40c-228f-4f2e-9dbf-5b256887e071
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- name: 🇯🇵 日本 (Japan) 34 - cr7
   server: 84.247.155.196
   port: 443
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
-- name: 🇯🇵 日本 (Japan) 23 - cr7
-  server: www.visa.com.hk
-  port: 443
+- name: 🇯🇵 日本 (Japan) 35 - cr7
+  server: jp.075661.xyz
+  port: 46935
   udp: true
   type: vless
-  uuid: fbef0181-7398-41da-9862-98344df04ad4
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  flow: xtls-rprx-vision
   tls: true
-  servername: jp-osa.862400.xyz
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /announcement
-    headers:
-      Host: jp-osa.862400.xyz
-- name: 🇯🇵 日本 (Japan) 24 - cr7
-  server: 104.26.0.1
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 25 - cr7
-  server: 168.138.43.75
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 168.138.43.75
-- name: 🇯🇵 日本 (Japan) 26 - cr7
-  server: 8.209.196.11
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  servername: yahoo.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -310,6 +399,15 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 24 - cr7
   - 🇯🇵 日本 (Japan) 25 - cr7
   - 🇯🇵 日本 (Japan) 26 - cr7
+  - 🇯🇵 日本 (Japan) 27 - cr7
+  - 🇯🇵 日本 (Japan) 28 - cr7
+  - 🇯🇵 日本 (Japan) 29 - cr7
+  - 🇯🇵 日本 (Japan) 30 - cr7
+  - 🇯🇵 日本 (Japan) 31 - cr7
+  - 🇯🇵 日本 (Japan) 32 - cr7
+  - 🇯🇵 日本 (Japan) 33 - cr7
+  - 🇯🇵 日本 (Japan) 34 - cr7
+  - 🇯🇵 日本 (Japan) 35 - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -341,5 +439,14 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 24 - cr7
   - 🇯🇵 日本 (Japan) 25 - cr7
   - 🇯🇵 日本 (Japan) 26 - cr7
+  - 🇯🇵 日本 (Japan) 27 - cr7
+  - 🇯🇵 日本 (Japan) 28 - cr7
+  - 🇯🇵 日本 (Japan) 29 - cr7
+  - 🇯🇵 日本 (Japan) 30 - cr7
+  - 🇯🇵 日本 (Japan) 31 - cr7
+  - 🇯🇵 日本 (Japan) 32 - cr7
+  - 🇯🇵 日本 (Japan) 33 - cr7
+  - 🇯🇵 日本 (Japan) 34 - cr7
+  - 🇯🇵 日本 (Japan) 35 - cr7
 rules:
 - MATCH,PROXIES

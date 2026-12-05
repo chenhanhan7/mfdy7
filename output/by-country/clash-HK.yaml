@@ -5,14 +5,51 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - cr7
-  server: 202.146.222.174
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - cr7
+  server: 210.0.244.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4f802645-ef89-4ad4-8bb9-92304a7dafe5
+  tls: true
+  reality-opts:
+    public-key: LoQ94tKxPFGwG_q9BaiNK8M4O0Hgal7ypDq_k7ViWk4
+    short-id: ccbf79e34616
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - cr7
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: nas.aizhzo.com
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - cr7
+  server: 218.102.165.5
+  port: 16706
+  udp: true
+  type: trojan
+  password: 2229a0db-0fc1-4523-bc85-94c1c8dd3b83
+  sni: hk05-z.ylxblkyndjj.sbs
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - cr7
+  server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: t.me
+  sni: 202.146.222.89
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - cr7
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - cr7
   server: 202.146.222.54
   port: 443
   udp: true
@@ -20,23 +57,56 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - cr7
-  server: 5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - cr7
+  server: 202.146.222.174
   port: 443
   udp: true
   type: hysteria2
-  password: 2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d
-  sni: 5a0dd205-tpneo0-twnp5a-ahsb.hk3.hyhuawei.com
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - cr7
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - cr7
   server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2≡ƒç
+  sni: "https://t.me/wangcai2ð\x9F\x87"
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - cr7
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - cr7
+  server: cb5bf3d8-tmeqo0-0-1jcwu.nw4.hyhuawei.com
+  port: 443
+  udp: true
+  type: hysteria2
+  password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
+  sni: cb5bf3d8-tmeqo0-0-1jcwu.nw4.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - cr7
+  server: hp.cpminig.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vvCSGfEaZ0eBFTb-QK3xGIZU1ia2oBJSbfwSP947EUo
+    short-id: c616738756ac
+  servername: www.hkbea.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - cr7
+  server: 103.238.227.211
+  port: 21002
+  udp: true
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+  tls: true
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: f0e6a8bb98db3efd
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - cr7
   server: 103.238.227.211
   port: 21004
   udp: true
@@ -47,20 +117,8 @@ proxies:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
     short-id: 2f34703f16523c80
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - cr7
-  server: 103.238.227.211
-  port: 21003
-  udp: true
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-  tls: true
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: eb9539689690d35c
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - cr7
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - cr7
   server: 103.238.227.211
   port: 21001
   udp: true
@@ -72,54 +130,26 @@ proxies:
     short-id: b6dfd5c750351c57
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - cr7
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - cr7
   server: 103.238.227.211
-  port: 21002
+  port: 21003
   udp: true
   type: vless
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
   tls: true
   reality-opts:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: f0e6a8bb98db3efd
+    short-id: eb9539689690d35c
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - cr7
-  server: 152.32.254.68
-  port: 5010
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - cr7
+  server: 119.236.249.180
+  port: 443
   udp: true
   type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: nas.aizhzo.com
+  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
+  sni: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
   skip-cert-verify: false
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - cr7
-  server: b3z1a.xiaoyan.io
-  port: 16622
-  udp: true
-  type: vmess
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - cr7
-  server: b3z1a.xiaoyan.io
-  port: 16632
-  udp: true
-  type: vmess
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -136,6 +166,10 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 09 - cr7
   - 🇭🇰 中国香港 (Hong Kong) 10 - cr7
   - 🇭🇰 中国香港 (Hong Kong) 11 - cr7
+  - 🇭🇰 中国香港 (Hong Kong) 12 - cr7
+  - 🇭🇰 中国香港 (Hong Kong) 13 - cr7
+  - 🇭🇰 中国香港 (Hong Kong) 14 - cr7
+  - 🇭🇰 中国香港 (Hong Kong) 15 - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -152,5 +186,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 09 - cr7
   - 🇭🇰 中国香港 (Hong Kong) 10 - cr7
   - 🇭🇰 中国香港 (Hong Kong) 11 - cr7
+  - 🇭🇰 中国香港 (Hong Kong) 12 - cr7
+  - 🇭🇰 中国香港 (Hong Kong) 13 - cr7
+  - 🇭🇰 中国香港 (Hong Kong) 14 - cr7
+  - 🇭🇰 中国香港 (Hong Kong) 15 - cr7
 rules:
 - MATCH,PROXIES
