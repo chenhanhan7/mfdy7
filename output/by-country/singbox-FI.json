@@ -20,6 +20,39 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 02 - cr7",
+      "server": "storage-finland.peregrine-sub.net",
+      "server_port": 25353,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage-finland.peregrine-sub.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
+          "short_id": "664b92f5168dd1b4"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - cr7",
+      "server": "31.77.158.10",
+      "server_port": 5442,
+      "password": "e2deb670-12ed-400b-b962-a8d7bedc4c25",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi.stopurban.ru",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - cr7",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -29,7 +62,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -40,23 +73,26 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - cr7",
-      "server": "45.15.186.177",
-      "server_port": 23545,
-      "uuid": "fafb42e6-7d81-40aa-bf4d-e849f4136a5b",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - cr7",
+      "server": "lv1front.alexdevtool.com",
+      "server_port": 8443,
+      "uuid": "868f8edb-1dad-4ce5-bb3a-57eee507650b",
       "tls": {
         "enabled": true,
-        "server_name": "fi-1.udpstream.shop",
+        "server_name": "lv1front.alexdevtool.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0",
-          "short_id": "4c9499e6fc251e0c"
+          "public_key": "KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8",
+          "short_id": "a7c29e15f40b8d63"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
@@ -66,7 +102,9 @@
         "auto",
         "🇫🇮 芬兰 (Finland) 01 - cr7",
         "🇫🇮 芬兰 (Finland) 02 - cr7",
-        "🇫🇮 芬兰 (Finland) 03 - cr7"
+        "🇫🇮 芬兰 (Finland) 03 - cr7",
+        "🇫🇮 芬兰 (Finland) 04 - cr7",
+        "🇫🇮 芬兰 (Finland) 05 - cr7"
       ]
     },
     {
@@ -75,7 +113,9 @@
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01 - cr7",
         "🇫🇮 芬兰 (Finland) 02 - cr7",
-        "🇫🇮 芬兰 (Finland) 03 - cr7"
+        "🇫🇮 芬兰 (Finland) 03 - cr7",
+        "🇫🇮 芬兰 (Finland) 04 - cr7",
+        "🇫🇮 芬兰 (Finland) 05 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
