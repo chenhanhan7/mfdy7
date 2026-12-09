@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - cr7",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
+      "type": "hysteria2",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 - cr7",
+      "server": "tr-bur-01.theunknows.com",
+      "server_port": 444,
+      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
       "tls": {
         "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
+        "server_name": "tr-bur-01.theunknows.com",
+        "insecure": false
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - cr7"
+        "🇹🇷 土耳其 (Turkey) 01 - cr7"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - cr7"
+        "🇹🇷 土耳其 (Turkey) 01 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
