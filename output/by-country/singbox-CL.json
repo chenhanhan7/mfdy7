@@ -4,15 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - cr7",
-      "server": "tr-bur-01.theunknows.com",
-      "server_port": 444,
-      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr-bur-01.theunknows.com",
-        "insecure": false
+      "type": "vmess",
+      "tag": "🇨🇱 智利 (Chile) 01 - cr7",
+      "server": "170.239.86.176",
+      "server_port": 40708,
+      "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/arki"
       }
     },
     {
@@ -20,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 - cr7"
+        "🇨🇱 智利 (Chile) 01 - cr7"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - cr7"
+        "🇨🇱 智利 (Chile) 01 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
