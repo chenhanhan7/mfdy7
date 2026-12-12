@@ -6,6 +6,58 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - cr7",
+      "server": "222.167.237.236",
+      "server_port": 443,
+      "uuid": "ec1df061-d747-4624-9bc6-439ddc5fa945",
+      "tls": {
+        "enabled": true,
+        "server_name": "tansy-crest.cdn.cachefleet.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ]
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3fa1cdac1830d911"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - cr7",
+      "server": "95.174.92.103",
+      "server_port": 443,
+      "uuid": "7e38bd8f-c4b6-49c4-8b53-4efb7055dce5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "user-ru24.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30",
+          "short_id": "ce4cd8d433634055"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - cr7",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - cr7",
       "server": "185.178.208.167",
       "server_port": 443,
       "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
@@ -34,14 +86,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 - cr7"
+        "🇷🇺 俄罗斯 (Russia) 01 - cr7",
+        "🇷🇺 俄罗斯 (Russia) 02 - cr7",
+        "🇷🇺 俄罗斯 (Russia) 03 - cr7",
+        "🇷🇺 俄罗斯 (Russia) 04 - cr7"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 - cr7"
+        "🇷🇺 俄罗斯 (Russia) 01 - cr7",
+        "🇷🇺 俄罗斯 (Russia) 02 - cr7",
+        "🇷🇺 俄罗斯 (Russia) 03 - cr7",
+        "🇷🇺 俄罗斯 (Russia) 04 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

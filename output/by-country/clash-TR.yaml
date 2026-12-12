@@ -5,23 +5,46 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - cr7
-  server: trtn.fusetea.ir
-  port: 4050
+  server: 155.103.70.195
+  port: 26779
+  udp: true
+  type: vmess
+  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  alterId: 0
+  cipher: auto
+- name: 🇹🇷 土耳其 (Turkey) 02 - cr7
+  server: game.celvixo.ir
+  port: 2087
+  udp: true
+  type: vless
+  uuid: 5901d318-a4d7-4b6e-5528-17febccab1a0
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: 🇹🇷 土耳其 (Turkey) 03 - cr7
+  server: 45.92.219.110
+  port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - cr7
+  - 🇹🇷 土耳其 (Turkey) 02 - cr7
+  - 🇹🇷 土耳其 (Turkey) 03 - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - cr7
+  - 🇹🇷 土耳其 (Turkey) 02 - cr7
+  - 🇹🇷 土耳其 (Turkey) 03 - cr7
 rules:
 - MATCH,PROXIES

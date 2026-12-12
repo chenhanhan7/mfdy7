@@ -5,6 +5,39 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - cr7
+  server: 222.167.237.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
+  tls: true
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+- name: 🇷🇺 俄罗斯 (Russia) 02 - cr7
+  server: 95.174.92.103
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 - cr7
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  type: hysteria2
+  password: 41edb44c8e
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 04 - cr7
   server: 185.178.208.167
   port: 443
   udp: true
@@ -25,11 +58,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - cr7
+  - 🇷🇺 俄罗斯 (Russia) 02 - cr7
+  - 🇷🇺 俄罗斯 (Russia) 03 - cr7
+  - 🇷🇺 俄罗斯 (Russia) 04 - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - cr7
+  - 🇷🇺 俄罗斯 (Russia) 02 - cr7
+  - 🇷🇺 俄罗斯 (Russia) 03 - cr7
+  - 🇷🇺 俄罗斯 (Russia) 04 - cr7
 rules:
 - MATCH,PROXIES
