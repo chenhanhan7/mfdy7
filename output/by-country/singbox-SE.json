@@ -12,21 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 - cr7",
-      "server": "138.199.55.230",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 - cr7",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - cr7",
       "server": "62.93.166.155",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -36,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -47,8 +34,21 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 - cr7",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - cr7",
       "server": "62.93.166.184",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 - cr7",
+      "server": "138.199.55.230",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -70,7 +70,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
@@ -98,32 +98,6 @@
     {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 07 - cr7",
-      "server": "177.3.209.36",
-      "server_port": 443,
-      "uuid": "31bb50c4-06cf-43f0-a599-71cc3e76dc10",
-      "tls": {
-        "enabled": true,
-        "server_name": "se3.mmgse.dynv6.net",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws-direct-se3",
-        "headers": {
-          "Host": "se3.mmgse.dynv6.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 08 - cr7",
       "server": "48.102.143.203",
       "server_port": 8443,
       "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
@@ -133,7 +107,7 @@
         "server_name": "www.oxaeprivett.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -144,7 +118,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 09 - cr7",
+      "tag": "🇸🇪 瑞典 (Sweden) 08 - cr7",
       "server": "136.148.214.36",
       "server_port": 443,
       "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
@@ -174,8 +148,7 @@
         "🇸🇪 瑞典 (Sweden) 05 - cr7",
         "🇸🇪 瑞典 (Sweden) 06 - cr7",
         "🇸🇪 瑞典 (Sweden) 07 - cr7",
-        "🇸🇪 瑞典 (Sweden) 08 - cr7",
-        "🇸🇪 瑞典 (Sweden) 09 - cr7"
+        "🇸🇪 瑞典 (Sweden) 08 - cr7"
       ]
     },
     {
@@ -189,8 +162,7 @@
         "🇸🇪 瑞典 (Sweden) 05 - cr7",
         "🇸🇪 瑞典 (Sweden) 06 - cr7",
         "🇸🇪 瑞典 (Sweden) 07 - cr7",
-        "🇸🇪 瑞典 (Sweden) 08 - cr7",
-        "🇸🇪 瑞典 (Sweden) 09 - cr7"
+        "🇸🇪 瑞典 (Sweden) 08 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
