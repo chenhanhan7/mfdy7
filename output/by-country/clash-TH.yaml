@@ -12,17 +12,28 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇭 泰国 (Thailand) 02 - cr7
+  server: 158.173.247.130
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 03 - cr7
   server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   network: ws
   ws-opts:
-    path: /put
+    path: /zaya
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 03 - cr7
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 04 - cr7
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -33,17 +44,6 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 04 - cr7
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 05 - cr7
   server: aisplay.ais.co.th
   port: 80
@@ -60,12 +60,23 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
-    path: /zaya
+    path: /ggf
     headers:
-      Host: d18hybc8il36ui.cloudfront.net
+      Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 07 - cr7
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +88,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 04 - cr7
   - 🇹🇭 泰国 (Thailand) 05 - cr7
   - 🇹🇭 泰国 (Thailand) 06 - cr7
+  - 🇹🇭 泰国 (Thailand) 07 - cr7
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +100,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 04 - cr7
   - 🇹🇭 泰国 (Thailand) 05 - cr7
   - 🇹🇭 泰国 (Thailand) 06 - cr7
+  - 🇹🇭 泰国 (Thailand) 07 - cr7
 rules:
 - MATCH,PROXIES

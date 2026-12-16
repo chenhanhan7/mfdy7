@@ -4,9 +4,17 @@
   },
   "outbounds": [
     {
+      "type": "shadowsocks",
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 01 - cr7",
+      "server": "158.173.247.66",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vless",
-      "tag": "🇱🇺 卢森堡 (Luxembourg) 01 - cr7",
-      "server": "158.173.198.7",
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 02 - cr7",
+      "server": "158.173.247.66",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -29,14 +37,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 卢森堡 (Luxembourg) 01 - cr7"
+        "🇧🇩 孟加拉 (Bangladesh) 01 - cr7",
+        "🇧🇩 孟加拉 (Bangladesh) 02 - cr7"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 卢森堡 (Luxembourg) 01 - cr7"
+        "🇧🇩 孟加拉 (Bangladesh) 01 - cr7",
+        "🇧🇩 孟加拉 (Bangladesh) 02 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
