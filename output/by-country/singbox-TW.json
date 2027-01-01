@@ -14,7 +14,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - cr7",
-      "server": "136.176.200.6",
+      "server": "136.176.200.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -27,7 +27,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - cr7",
-      "server": "136.176.200.17",
+      "server": "136.176.200.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -40,7 +40,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - cr7",
-      "server": "136.176.200.8",
+      "server": "136.176.200.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -51,8 +51,21 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 05 - cr7",
+      "server": "136.176.200.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - cr7",
       "server": "136.176.200.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -62,7 +75,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -73,35 +86,26 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - cr7",
-      "server": "vpn-tw-002.fastervpn.world",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - cr7",
+      "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "whatsapp.com",
+        "server_name": "127.0.0.1",
         "insecure": true
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 07 - cr7",
-      "server": "130.94.36.68",
-      "server_port": 443,
-      "uuid": "1e95ba10-cae4-4ecc-b8c9-f170fb71e401",
-      "flow": "xtls-rprx-vision",
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 08 - cr7",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs",
-          "short_id": "5d8f27f6f68c50ed"
-        }
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "insecure": true
       }
     },
     {
@@ -115,7 +119,8 @@
         "🇹🇼 中国台湾 (Taiwan) 04 - cr7",
         "🇹🇼 中国台湾 (Taiwan) 05 - cr7",
         "🇹🇼 中国台湾 (Taiwan) 06 - cr7",
-        "🇹🇼 中国台湾 (Taiwan) 07 - cr7"
+        "🇹🇼 中国台湾 (Taiwan) 07 - cr7",
+        "🇹🇼 中国台湾 (Taiwan) 08 - cr7"
       ]
     },
     {
@@ -128,7 +133,8 @@
         "🇹🇼 中国台湾 (Taiwan) 04 - cr7",
         "🇹🇼 中国台湾 (Taiwan) 05 - cr7",
         "🇹🇼 中国台湾 (Taiwan) 06 - cr7",
-        "🇹🇼 中国台湾 (Taiwan) 07 - cr7"
+        "🇹🇼 中国台湾 (Taiwan) 07 - cr7",
+        "🇹🇼 中国台湾 (Taiwan) 08 - cr7"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
